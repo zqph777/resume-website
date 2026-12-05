@@ -322,6 +322,7 @@ a { color: inherit; }
 }
 
 .image-link img { width: 100%; height: 100%; max-height: 312px; object-fit: contain; }
+.detail-page[data-detail="projects"] .image-link img { height: auto; }
 .certificates .image-link img { max-height: 220px; }
 .image-link:hover { border-color: #e9d5ad; }
 .image-link span {
@@ -466,6 +467,8 @@ a { color: inherit; }
 .contact-detail .contact-list { margin-top: 13px; }
 
 @media (max-width: 760px) {
+  .detail-page[data-detail="projects"] :is(.detail-grid, .image-group) { grid-template-columns: minmax(0, 1fr); }
+  .detail-page[data-detail="projects"] .image-link img { max-height: min(440px, 65svh); }
   .detail-page[data-detail] .detail-header { padding-top: 14px; }
   .detail-page[data-detail] .wordmark { font-size: 17px; }
   .detail-hero { grid-template-columns: minmax(0, 1fr); padding-block: 72px 43px; align-content: center; }
