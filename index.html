@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN" class="journey-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b0d">
+  <meta name="description" content="曾庆朋赫的个人简历、作品、竞赛与证书。">
+  <title>曾庆朋赫 · 个人简历</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/journey.css">
+  <script src="assets/three.min.js" defer></script>
+  <script src="assets/water-grain.js" defer></script>
+  <script src="assets/scenes.js" defer></script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="journey" data-chapter="about" data-shot="shore">
+  <dialog class="intro" aria-labelledby="intro-title">
+    <canvas class="intro-dust" aria-hidden="true"></canvas>
+    <p id="intro-title" class="intro-title">曾庆朋赫</p>
+    <div class="intro-orbits" aria-hidden="true"><i></i><i></i><span></span></div>
+    <p class="intro-progress">正在准备 <span aria-hidden="true">000</span></p>
+    <p class="intro-line" hidden>江苏大学 · 农业智能装备工程</p>
+    <form class="intro-enter" method="dialog" hidden><button class="pill" autofocus>进入简历</button></form>
+    <p class="intro-sound">建议开启声音</p>
+  </dialog>
+  <script>
+    (() => {
+      const intro = document.querySelector('.intro');
+      if (!location.hash && intro.showModal) {
+        intro.showModal();
+        document.documentElement.classList.add('intro-open');
+      }
+    })();
+  </script>
+  <a class="skip-link" href="#about">跳到正文</a>
+  <div class="stage" aria-hidden="true"><canvas id="stage"></canvas></div>
+  <div class="scene-veil" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#about" data-shore aria-label="曾庆朋赫，回到开头">曾庆朋赫</a>
+    <div class="header-actions">
+      <a class="pill top-works" href="projects.html">作品</a>
+      <button type="button" class="pill sound-toggle" aria-label="开启声音" aria-pressed="false">
+        <span class="sound-wave" aria-hidden="true"></span>
+      </button>
+      <a class="pill header-contact" href="contact.html">联系我</a>
+      <details class="site-menu">
+        <summary class="pill menu-toggle" aria-label="菜单"><span class="menu-icon" aria-hidden="true"></span></summary>
+        <nav class="menu-panel" aria-label="简历菜单">
+          <a href="#about"><span>关于我</span><small>江苏大学</small></a>
+          <a href="skills.html"><span>技能</span><small>工具与协作</small></a>
+          <a href="projects.html"><span>作品</span><small>应用与创作</small></a>
+          <a href="awards.html"><span>竞赛</span><small>机器人及仿真</small></a>
+          <a href="certificates.html"><span>证书</span><small>AI 相关认证</small></a>
+          <a href="contact.html"><span>联系我</span></a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <nav class="chapter-rail" aria-label="简历章节">
+    <a href="#about" data-shore aria-current="location"><span class="rail-number" aria-hidden="true">01</span><span class="rail-label">起点</span></a>
+    <a href="#skills"><span class="rail-number" aria-hidden="true">02</span><span class="rail-label">技能</span></a>
+    <a href="#works"><span class="rail-number" aria-hidden="true">03</span><span class="rail-label">作品</span></a>
+    <a href="#awards"><span class="rail-number" aria-hidden="true">04</span><span class="rail-label">竞赛</span></a>
+    <a href="#certificates"><span class="rail-number" aria-hidden="true">05</span><span class="rail-label">证书</span></a>
+    <a href="#contact"><span class="rail-number" aria-hidden="true">06</span><span class="rail-label">联系</span></a>
+  </nav>
+
+  <a class="scroll-cue" href="#overview">向下滚动<span aria-hidden="true"></span></a>
+  <main id="content" class="chapters">
+    <section id="about" class="chapter frame origin-frame" data-stop="1" aria-labelledby="name">
+      <img class="shore-portrait" src="assets/shore-portrait.webp" width="355" height="720" alt="">
+      <h1 id="name">曾庆朋赫</h1>
+      <p>江苏大学 <span aria-hidden="true">·</span> 农业智能装备工程</p>
+      <p data-birthdate="2008-01-24">18 岁</p>
+    </section>
+    <section id="overview" class="chapter frame overview-frame" data-stop="2" aria-labelledby="overview-title">
+      <div class="overview-focus">正在探索AI+农业自动化</div>
+      <p class="frame-kicker">关于我</p>
+      <h2 id="overview-title">用 AI 做工具，<br>也做创作</h2>
+      <p>喜欢足球、音乐和阅读，也会用 AI 把灵感写成歌。</p>
+    </section>
+    <section id="skills" class="chapter frame skill-frame" data-stop="3" aria-labelledby="skills-title">
+      <div class="skill-intro">
+        <h2 id="skills-title">用多个智能体<br>完成一件事</h2>
+        <p>用 LiteLLM 接入和调度 AI 工具，按任务分配方案、设计、开发和排查。</p>
+      </div>
+      <div class="skill-cards">
+        <a class="detail-card" href="skills.html#collaboration">
+          <h3>多智能体协作</h3>
+          <p>熟悉 DeepSeek Harness、Codex 和 Claude Code。用 Claude 负责方案决策和界面设计，用 Codex 负责执行、后端开发和问题排查。</p>
+        </a>
+        <a class="detail-card" href="skills.html#creation">
+          <h3>技能与创作</h3>
+          <p>按项目需要设计技能和插件，擅长用 AI 辅助编程和设计 PPT。也用 AI 作曲和制作 MV。</p>
+        </a>
+      </div>
+    </section>
+    <section id="works" class="chapter frame work-frame" data-stop="4" aria-labelledby="works-title">
+      <div class="work-intro">
+        <h2 id="works-title">从校园出行<br>到每日资讯</h2>
+        <p>做过校内公交助手、旅行攻略评估和每日简报，也开源了工作流可视化工具。</p>
+        <a class="pill frame-action" href="projects.html#work-list">查看 6 个作品</a>
+      </div>
+      <nav class="work-gallery" aria-labelledby="work-gallery-title">
+        <h3 id="work-gallery-title">作品</h3>
+        <div class="work-links">
+          <a href="projects.html#classroom">
+            <strong>国家安全课堂演示</strong><img src="assets/work-covers/classroom.webp" alt="">
+            <span>制作 HTML 演示文档，用于国家安全课堂展示。</span>
+          </a>
+          <a href="projects.html#workflow">
+            <strong>日常工作流可视化 Skill</strong><img src="assets/work-covers/workflow.webp" alt="">
+            <span>我在 GitHub 上开源的第一个项目。尝试将日常工作流程可视化，探索 AI 辅助工作的新方式。</span>
+          </a>
+          <a href="projects.html#campus-bus">
+            <strong>江苏大学校内公交助手</strong><img src="assets/work-covers/campus-bus.webp" alt="">
+            <span>为校内公交出行提供路线查询和最佳乘车路线建议。</span>
+          </a>
+          <a href="projects.html#travel">
+            <strong>小红书旅游攻略评估助手「OO」</strong><img src="assets/work-covers/travel.webp" alt="">
+            <span>通过 API 接入 Agnes 3.0 Flash，并接入高德 MCP 和小红书 MCP，辅助评估小红书上的旅游攻略。</span>
+          </a>
+          <a href="projects.html#daily-brief">
+            <strong>每日资讯推送「一日之计」</strong><img src="assets/work-covers/daily-brief.webp" alt="">
+            <span>接入 DeepSeek V4.1 Flash，通过自定义 Skill 按规则从全网筛选当日 AI 资讯和国际重大新闻。内置独立的评分体系，为每条新闻提供重要性评分和影响分析。</span>
+          </a>
+          <a href="projects.html#music-video">
+            <strong>《把江大走成副歌》歌曲与 MV</strong><img src="assets/work-covers/music-video.webp" alt="">
+            <span>使用 AI 工具创作歌曲并制作 MV，作品在抖音的播放量超过 1,000 次。</span>
+          </a>
+        </div>
+      </nav>
+    </section>
+    <section id="awards" class="chapter frame award-frame" data-stop="5" aria-labelledby="awards-title">
+      <h2 id="awards-title"><a href="awards.html">第十九届先进机器人及仿真技术大赛</a></h2>
+      <p>代表江苏大学参加水中机器鱼障碍竞速</p>
+      <div class="award-proofs">
+        <figure>
+          <figcaption>国家级三等奖</figcaption>
+          <a class="image-link" href="竞赛素材/第十九届先进机器人及仿真技术大赛/Snipaste_2026-11-24_20-27-40.png">
+            <img src="assets/rst-national.webp" alt="国赛三等奖证书"><span aria-hidden="true">放大</span>
+          </a>
+        </figure>
+        <figure>
+          <figcaption>江苏省一等奖</figcaption>
+          <a class="image-link" href="竞赛素材/第十九届先进机器人及仿真技术大赛/Snipaste_2026-11-24_20-27-21.png">
+            <img src="assets/rst-jiangsu.webp" alt="江苏赛区一等奖证书"><span aria-hidden="true">放大</span>
+          </a>
+        </figure>
+      </div>
+    </section>
+    <section id="certificates" class="chapter frame certificate-frame" data-stop="6" aria-labelledby="certificates-title">
+      <header class="certificate-intro">
+        <h2 id="certificates-title"><a href="certificates.html">8 项 AI 证书</a></h2>
+        <p>涵盖人工智能训练、智能体开发、模型微调和提示词工程。</p>
+        <p>认证来源包括华为、科大讯飞、字节跳动和阿里云达摩院。</p>
+      </header>
+      <div class="certificate-gallery">
+        <a class="image-link" href="证书素材/科大讯飞AI大学堂/智能体工程师认证.png">
+          <img src="assets/certificate-covers/agent.webp" alt="智能体工程师认证">
+          <strong aria-hidden="true">智能体工程师认证</strong>
+        </a>
+        <a class="image-link" href="证书素材/科大讯飞AI大学堂/微调工程师认证.png">
+          <img src="assets/certificate-covers/fine-tuning.webp" alt="微调工程师认证">
+          <strong aria-hidden="true">微调工程师认证</strong>
+        </a>
+        <a class="image-link" href="证书素材/科大讯飞AI大学堂/Prompt工程师认证.png">
+          <img src="assets/certificate-covers/prompt.webp" alt="Prompt 工程师认证">
+          <strong aria-hidden="true">Prompt 工程师认证</strong>
+        </a>
+        <a class="image-link" href="证书素材/Datawhale-豆包MarsCode/AI+编程能力认证证书.png">
+          <img src="assets/certificate-covers/ai-coding.webp" alt="AI+编程能力认证证书">
+          <strong aria-hidden="true">AI+编程能力认证证书</strong>
+        </a>
+        <a class="image-link" href="证书素材/华为/人工智能初识微认证.png">
+          <img src="assets/certificate-covers/ai-intro.webp" alt="人工智能初识微认证">
+          <strong aria-hidden="true">人工智能初识微认证</strong>
+        </a>
+        <a class="image-link" href="证书素材/阿里巴巴橙点同学/人工智能训练师（初级）培训证明.png">
+          <img src="assets/certificate-covers/trainer-course.webp" alt="人工智能训练师（初级）培训证明">
+          <strong aria-hidden="true">人工智能训练师（初级）培训证明</strong>
+        </a>
+        <a class="image-link" href="证书素材/达摩院/人工智能训练师证书（初级）.png">
+          <img src="assets/certificate-covers/trainer-junior.webp" alt="人工智能训练师证书（初级）">
+          <strong aria-hidden="true">人工智能训练师证书（初级）</strong>
+        </a>
+        <a class="image-link" href="证书素材/达摩院/人工智能训练师证书（高级）.png">
+          <img src="assets/certificate-covers/trainer-senior.webp" alt="人工智能训练师证书（高级）">
+          <strong aria-hidden="true">人工智能训练师证书（高级）</strong>
+        </a>
+      </div>
+    </section>
+    <section id="contact" class="chapter frame contact-frame" data-stop="7" aria-labelledby="contact-title">
+      <p class="frame-kicker">曾庆朋赫</p>
+      <div class="contact-row">
+        <h2 id="contact-title"><a href="contact.html">联系我</a></h2>
+        <dl class="contact-list">
+          <div><dt>邮箱</dt><dd><a href="mailto:2192099601@qq.com">2192099601@qq.com</a></dd></div>
+          <div><dt>电话</dt><dd><a href="tel:13860439547">13860439547</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <dialog class="image-dialog" aria-label="证书原图">
+    <form method="dialog"><button class="pill">关闭</button></form>
+    <img alt="">
+  </dialog>
+  <div class="scene-pointer" aria-hidden="true"><span></span></div>
+</body>
+</html>
